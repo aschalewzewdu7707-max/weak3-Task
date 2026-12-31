@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AASTU Construction - Task 3</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; line-height: 1.6; color: #222; }
+    header, footer { background: #e65100; color: white; padding: 24px 20px; text-align: center; }
+    nav { background: #fff3e0; padding: 12px; text-align: center; }
+    nav a { margin: 0 12px; color: #e65100; text-decoration: none; font-weight: bold; }
+    main { max-width: 900px; margin: 0 auto; padding: 20px; }
+    section { margin-bottom: 38px; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    article { border: 1px solid #ddd; border-radius: 10px; padding: 16px; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 24px; }
+    caption { font-weight: bold; padding: 10px; }
+    th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+    thead th { background: #e65100; color: white; }
+    label { display: block; margin-top: 14px; font-weight: bold; }
+    input, select, textarea { width: 100%; padding: 10px; margin-top: 5px; box-sizing: border-box; }
+    fieldset { margin-top: 18px; padding: 15px; }
+    fieldset label { font-weight: normal; }
+    fieldset input { width: auto; }
+    button { background: #e65100; color: white; border: 0; padding: 12px 26px; margin-top: 20px; cursor: pointer; font-size: 16px; border-radius: 6px; }
+    a:focus, input:focus, select:focus, textarea:focus, button:focus { outline: 3px solid #1a73e8; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>AASTU Construction</h1>
+    <p>We build strong homes, roads and bridges in Ethiopia.</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#register">Register</a>
+  </nav>
+
+  <main>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Us</h2>
+      <p>AASTU Construction is a <strong>trusted construction company</strong>. We build <em>safe</em> and <mark>quality</mark> projects for families, schools and businesses.</p>
+      <p>Our team includes engineers, architects and skilled workers with many years of experience.</p>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="services">
+        <article>
+          <h3>Building Construction</h3>
+          <p>Homes, apartments, schools and office buildings.</p>
+        </article>
+        <article>
+          <h3>Road Construction</h3>
+          <p>City roads, rural roads and drainage systems.</p>
+        </article>
+        <article>
+          <h3>Bridge Construction</h3>
+          <p>Small and large bridges with strong materials.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects table -->
+    <section id="projects">
+      <h2>Project Schedule</h2>
+      <table>
+        <caption>Construction projects and times</caption>
+        <thead>
+          <tr>
+            <th scope="col">Day</th>
+            <th scope="colgroup" colspan="2">Work Sessions</th>
+          </tr>
+          <tr>
+            <th scope="col"></th>
+            <th scope="col">Morning</th>
+            <th scope="col">Afternoon</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Monday</th>
+            <td>Foundation Work</td>
+            <td>Concrete Work</td>
+          </tr>
+          <tr>
+            <th scope="row">Wednesday</th>
+            <td>Wall Building</td>
+            <td>Roof Work</td>
+          </tr>
+          <tr>
+            <th scope="row">Friday</th>
+            <td>Road Work</td>
+            <td>Site Inspection</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table>
+        <caption>Current construction projects</caption>
+        <thead>
+          <tr>
+            <th scope="col">Project</th>
+            <th scope="col">Location</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Family House</th>
+            <td>Addis Ababa</td>
+            <td>In Progress</td>
+          </tr>
+          <tr>
+            <th scope="row">School Building</th>
+            <td>AASTU Campus</td>
+            <td>Confirmed</td>
+          </tr>
+          <tr>
+            <th scope="row">City Road</th>
+            <td>Aykel</td>
+            <td>Pending</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Registration form -->
+    <section id="register">
+      <h2>Project Registration</h2>
+      <p>Fill this form to request a construction project or a free consultation.</p>
+
+      <form action="/register" method="post">
+
+        <fieldset>
+          <legend>Customer details</legend>
+
+          <label for="full-name">Full name</label>
+          <input type="text" id="full-name" name="fullName" autocomplete="name" placeholder="Aschalew Zewdu" minlength="3" maxlength="50" required>
+
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required>
+
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+251 9XX XXX XXX" required>
+
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" minlength="3" maxlength="20" pattern="[A-Za-z0-9_]+" required>
+
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="16" max="100" required>
+
+          <label for="start-date">Project start date</label>
+          <input type="date" id="start-date" name="startDate" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Choose a project type</legend>
+          <label>
+            <input type="radio" name="projectType" value="building" required>
+            Building construction
+          </label>
+          <label>
+            <input type="radio" name="projectType" value="road">
+            Road construction
+          </label>
+          <label>
+            <input type="radio" name="projectType" value="bridge">
+            Bridge construction
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferred consultation format</legend>
+          <label>
+            <input type="radio" name="format" value="online" required>
+            Online
+          </label>
+          <label>
+            <input type="radio" name="format" value="in-person">
+            In person
+          </label>
+        </fieldset>
+
+        <label for="service">Service of interest</label>
+        <select id="service" name="service" required>
+          <option value="">Choose a service</option>
+          <option value="house">House building</option>
+          <option value="road">Road building</option>
+          <option value="bridge">Bridge building</option>
+          <option value="renovation">Renovation</option>
+        </select>
+
+        <label for="message">Project message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us about your construction project"></textarea>
+
+        <label>
+          <input type="checkbox" name="updates" value="yes">
+          Send me project updates
+        </label>
+
+        <button type="submit">Register Project</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 AASTU Construction - GDG Task 3</p>
+    <p><small>Built with semantic HTML, tables and accessible forms.</small></p>
+  </footer>
+
+</body>
+</html>
+or create a new repository on the command line
+echo "# weak3-Task" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/aschalewzewdu7707-max/weak3-Task.git
+git push -u origin main
+…or push an existing repository from the command line
+git remote add origin https://github.com/aschalewzewdu7707-max/weak3-Task.git
+git branch -M main
+git push -u origin main
